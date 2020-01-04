@@ -89,6 +89,17 @@ double averageRate;
 
 ---
 
+### 나의 방 상태 확인 (청소 전/중/후)
+
+#### Request Structure
+| Method | URL |
+|:------:|:---:|
+|   GET  | /orders/{naverId} |
+
+#### Response Fields
+| Name | Type | Description |
+|:----:|:----:|:-----------:|
+|   -  | Integer | 0:청소 전, 1:청소 중, 2:청소 끝 |
 
 
 
