@@ -30,6 +30,7 @@
 
 #### `OrderDetailDto`
 ```
+long orderId;
 String homeAddress;
 String requirements;
 int price;
@@ -101,11 +102,19 @@ double averageRate;
 |:----:|:----:|:-----------:|
 |   -  | Integer | 0:청소 전, 1:청소 중, 2:청소 끝 |
 
+---
 
+### 도비의 청소지원 (청소할 집 선택)
 
+---
 
+### 나의 방 청소에 지원한 도비 목록 조회
 
+---
 
+### 내 방을 청소할 도비 선택
+
+---
 ---
 ```
 ### 제목
