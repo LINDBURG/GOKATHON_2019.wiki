@@ -1,1 +1,1 @@
-### test
+### [Back API 스펙](https://github.com/LINDBURG/GOKATHON_2019/wiki/Back-API-Spec)
