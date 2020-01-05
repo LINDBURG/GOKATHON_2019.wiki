@@ -106,15 +106,36 @@ double averageRate;
 
 ### 도비의 청소지원 (청소할 집 선택)
 
+#### Request Structure
+| Method | URL |
+|:------:|:---:|
+|  POST  | /dobbys/{naverId}/orders/{orderId} |
+
 ---
 
 ### 나의 방 청소에 지원한 도비 목록 조회
+
+#### Request Structure
+| Method | URL |
+|:------:|:---:|
+|  GET   | /orders/{naverId}/dobbys |
+
+#### Response Fields
+| Name | Type | Description |
+|:----:|:----:|:-----------:|
+|   -  | List<DobbyResponseDto> | DobbyResponseDto 구조는 위에 이미 언급된 내용 참고 |
 
 ---
 
 ### 내 방을 청소할 도비 선택
 
----
+#### Request Structure
+| Method | URL |
+|:------:|:---:|
+|  POST  | /orders/{naverId}/dobbys/{dobbyId} |
+
+
+<br><br><br><br><br>
 ---
 ```
 ### 제목
