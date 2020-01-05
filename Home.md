@@ -11,4 +11,17 @@
 
 ![image](https://user-images.githubusercontent.com/38856352/71760301-c9c62b80-2efe-11ea-8dbe-83902f2c3382.png)
 
-/Users/kimhanju/Desktop/KakaoTalk_Photo_2020-01-05-10-24-50.jpeg
+![KakaoTalk_Photo_2020-01-05-10-24-50](https://user-images.githubusercontent.com/40706867/71773737-cd60bd80-2fa5-11ea-9bbb-fb9f679c041e.jpeg)
+### 초기 화면
+##### 네이버 아이디로 로그인하여 어플에 접속을 합니다.
+
+![KakaoTalk_Photo_2020-01-05-10-26-55](https://user-images.githubusercontent.com/40706867/71773744-f3865d80-2fa5-11ea-9b77-ea642d39e8c9.jpeg)
+### 학교 인증 화면
+##### 안암도비는 고려대학교 재학생을 대상으로 하는 서비스입니다.
+##### 학교 메일 인증을 통해 인증코드를 입력합니다.
+##### 메일로 발송된 코드와 다른 코드를 입력할 경우에 서비스를 이용할 수 없습니다.
+
+![KakaoTalk_Photo_2020-01-05-10-28-52](https://user-images.githubusercontent.com/40706867/71773750-30525480-2fa6-11ea-86b8-b87e298c2fb0.jpeg)
+![KakaoTalk_Photo_2020-01-05-10-29-50](https://user-images.githubusercontent.com/40706867/71773754-61328980-2fa6-11ea-868c-3eda0c43ea2d.jpeg)
+### 홈 화면
+##### 로그인 첫 화면입니다. 이 달의 도비, 요즘 hot한 도비 등을 알 수 있고 사진을 클릭하여 팔로우를 하거나 해당 도비의 정보를 알 수 있습니다.
