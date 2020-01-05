@@ -10,3 +10,5 @@
 | 문재호 |
 
 ![image](https://user-images.githubusercontent.com/38856352/71760301-c9c62b80-2efe-11ea-8dbe-83902f2c3382.png)
+
+/Users/kimhanju/Desktop/KakaoTalk_Photo_2020-01-05-10-24-50.jpeg
